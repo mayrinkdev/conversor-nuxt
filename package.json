@@ -12,12 +12,18 @@
   "dependencies": {
     "@nuxtjs/google-adsense": "^3.0.0",
     "bootstrap": "^5.3.3",
-    "nuxt": "^3.13.2",
+    "nuxt": "^4.7.1",
     "vue": "latest",
     "vue-router": "latest"
   },
   "devDependencies": {
     "sass": "^1.80.6",
     "sass-loader": "^16.0.3"
+  },
+  "overrides": {
+    "tar": "^8.1.2",
+    "readdir-glob": {
+      "minimatch": "^11.0.10"
+    }
   }
 }
